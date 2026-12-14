@@ -1,0 +1,394 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Partners | Memories Made Foundation</title>
+<meta name="description" content="Celebrating the community partners who support Memories Made Foundation of North Central Massachusetts.">
+<style>
+* {box-sizing:border-box;}
+body {
+ margin:0;
+ font-family:Arial, sans-serif;
+ background:#FFF9F0;
+ color:#302047;
+}
+header {
+ background:#432078;
+ padding:20px;
+ text-align:center;
+ color:white;
+}
+nav a {
+ color:white;
+ text-decoration:none;
+ font-weight:bold;
+ margin:10px;
+}
+.hero {
+ background:linear-gradient(135deg,#432078,#7834B9);
+ color:white;
+ padding:50px 20px;
+ text-align:center;
+}
+.hero h1 {font-size:36px;margin:15px 0;}
+.gold-text {color:#FFC83D;letter-spacing:2px;}
+.container {
+ max-width:1100px;
+ margin:auto;
+ padding:25px 18px;
+}
+.intro {
+ text-align:center;
+ line-height:1.8;
+ max-width:800px;
+ margin:20px auto;
+}
+.event-title {
+ text-align:center;
+ padding:25px 10px;
+}
+.tier {
+ margin:35px 0;
+ text-align:center;
+}
+.tier h2 {margin-bottom:8px;}
+.partner-grid {
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:15px;
+}
+.partner {
+ background:white;
+ border:2px solid #DDD3E8;
+ border-radius:12px;
+ padding:18px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ text-decoration:none;
+ color:#302047;
+ box-shadow:0 3px 10px #00000009;
+}
+.partner img {
+ width:100%;
+ max-height:110px;
+ object-fit:contain;
+ margin-bottom:12px;
+}
+.partner strong {line-height:1.4;}
+.partner small {
+ display:block;
+ margin-top:10px;
+ color:#665477;
+}
+.featured .partner {
+ width:340px;
+ min-height:210px;
+ border-color:#C8A44D;
+}
+.platinum .partner {
+ width:270px;
+ min-height:175px;
+ border-color:#A3A9B5;
+}
+.gold .partner {
+ width:220px;
+ min-height:145px;
+ border-color:#C8A44D;
+}
+.silver .partner {
+ width:180px;
+ min-height:120px;
+ border-color:#B7B7C4;
+}
+.bronze .partner {
+ width:150px;
+ min-height:100px;
+ border-color:#B58159;
+}
+.supporter .partner {
+ width:150px;
+ min-height:90px;
+}
+.placeholder {
+ border-style:dashed;
+ background:#FFFFFF80;
+ color:#7834B9;
+}
+.placeholder:hover {
+ background:#EDE0FF;
+}
+.cta {
+ background:#432078;
+ color:white;
+ padding:35px 20px;
+ text-align:center;
+ border-radius:15px;
+ margin:40px 0;
+}
+.button {
+ display:inline-block;
+ padding:15px 22px;
+ background:#FFC83D;
+ color:#302047;
+ text-decoration:none;
+ font-weight:bold;
+ border-radius:8px;
+ margin:10px;
+}
+.archive {
+ background:#EDE0FF;
+ padding:25px 18px;
+ border-radius:15px;
+ margin:35px 0;
+}
+details {
+ background:white;
+ border-radius:10px;
+ padding:18px;
+ margin:15px 0;
+}
+summary {
+ cursor:pointer;
+ font-weight:bold;
+ color:#432078;
+}
+footer {
+ background:#432078;
+ color:white;
+ padding:30px 20px;
+ text-align:center;
+}
+footer a {color:#FFC83D;}
+@media(max-width:600px) {
+ .hero h1 {font-size:29px;}
+ .featured .partner {width:100%;}
+ .platinum .partner {width:46%;}
+ .gold .partner {width:46%;}
+ .silver .partner {width:46%;}
+ .bronze .partner {width:46%;}
+ .supporter .partner {width:46%;}
+ .partner {padding:12px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<strong>Memories Made Foundation</strong>
+<nav style="margin-top:15px;">
+<a href="index.html">Home</a>
+<a href="community-partners.html">Community Partners</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="gold-text">TOGETHER WE MAKE A DIFFERENCE</div>
+<h1>Our Community Partners</h1>
+<p>Every student deserves memories worth making.</p>
+</section>
+
+<main class="container">
+
+<div class="intro">
+<p>We are grateful for the businesses, organizations and individuals who have chosen to come alongside Memories Made Foundation.</p>
+<p>Whether through financial contributions, grant funding, donated services or reduced expenses, your generosity helps create opportunities and lasting memories for our local high school students.</p>
+</div>
+
+<div id="current-partners"></div>
+
+<section class="cta" id="become-partner">
+<h2>See Yourself Here?</h2>
+<p>Become part of something meaningful. Together, we can help more students experience high school without financial limitations holding them back.</p>
+<p>Financial sponsorships, donated services and community support are always welcome.</p>
+<a class="button" href="index.html">Contact Memories Made</a>
+<a class="button" href="https://cfncm.fcsuite.com/erp/donate/create/fund?funit_id=1858">Make a Donation</a>
+</section>
+
+<section class="archive">
+<h2>Our Legacy of Support</h2>
+<p>Honoring those who have helped us along the way. Your generosity will always be part of our story.</p>
+<div id="past-partners"></div>
+</section>
+
+</main>
+
+<footer>
+<strong>Memories Made Foundation of North Central Massachusetts</strong>
+<p>A charitable fund established through the Community Foundation of North Central Massachusetts.</p>
+<p>Every student deserves memories worth making.</p>
+<a href="index.html">Return to Home</a>
+</footer>
+
+<script>
+
+// ADD NEW SPONSORS IN THIS SECTION
+
+const events = [
+ {
+  name: "Prom With a Purpose",
+  year: "2027",
+  date: "February 27, 2027",
+  archiveDate: "2027-04-01",
+  partners: [
+   {
+    name: "Health Equity Partnership of North Central Mass (CHNA9)",
+    type: "Grant Partner",
+    tier: "featured",
+    logo: "",
+    website: ""
+   },
+   {
+    name: "Coff33 Corp",
+    type: "In-Kind Community Partner & Event Venue",
+    tier: "inkind",
+    logo: "",
+    website: ""
+   }
+  ]
+ }
+];
+
+// SPONSORSHIP LEVELS
+
+const tiers = [
+ {id:"featured", title:"Featured Community Partners", slots:0},
+ {id:"platinum", title:"Platinum Community Partners", slots:2},
+ {id:"gold", title:"Gold Community Partners", slots:4},
+ {id:"silver", title:"Silver Community Partners", slots:3},
+ {id:"bronze", title:"Bronze Community Partners", slots:4},
+ {id:"inkind", title:"In-Kind Community Partners", slots:0},
+ {id:"supporter", title:"Community Supporters", slots:0}
+];
+
+function createPartner(partner) {
+ const card = document.createElement(
+  partner.website ? "a" : "div"
+ );
+ card.className = "partner";
+
+ if(partner.website) {
+  card.href = partner.website;
+  card.target = "_blank";
+  card.rel = "noopener noreferrer";
+ }
+
+ if(partner.logo) {
+  const img = document.createElement("img");
+  img.src = partner.logo;
+  img.alt = partner.name;
+  img.onerror = function() {img.remove();};
+  card.appendChild(img);
+ }
+
+ const name = document.createElement("strong");
+ name.textContent = partner.name;
+ card.appendChild(name);
+
+ const type = document.createElement("small");
+ type.textContent = partner.type;
+ card.appendChild(type);
+
+ return card;
+}
+
+function renderEvent(event, archived) {
+ const section = document.createElement("section");
+
+ const heading = document.createElement("div");
+ heading.className = "event-title";
+
+ const title = document.createElement("h2");
+ title.textContent = event.name + " " + event.year;
+ heading.appendChild(title);
+
+ const date = document.createElement("p");
+ date.textContent = event.date;
+ heading.appendChild(date);
+ section.appendChild(heading);
+
+ tiers.forEach(tier => {
+  const sponsors = event.partners.filter(
+   p => p.tier === tier.id
+  );
+
+  const emptySlots = archived ? 0 :
+   Math.max(0, tier.slots - sponsors.length);
+
+  if(!sponsors.length && !emptySlots) return;
+
+  const group = document.createElement("div");
+  group.className = "tier " + tier.id;
+
+  const title = document.createElement("h2");
+  title.textContent = tier.title;
+  group.appendChild(title);
+
+  const grid = document.createElement("div");
+  grid.className = "partner-grid";
+
+  sponsors.forEach(partner => {
+   grid.appendChild(createPartner(partner));
+  });
+
+  for(let i=0; i<emptySlots; i++) {
+   const placeholder = document.createElement("a");
+   placeholder.className = "partner placeholder";
+   placeholder.href = "#become-partner";
+   placeholder.innerHTML =
+    "<strong>See Yourself Here!</strong><small>Become a Community Partner</small>";
+   grid.appendChild(placeholder);
+  }
+
+  group.appendChild(grid);
+  section.appendChild(group);
+ });
+
+ return section;
+}
+
+const today = new Intl.DateTimeFormat("en-CA", {
+ timeZone:"America/New_York",
+ year:"numeric",
+ month:"2-digit",
+ day:"2-digit"
+}).format(new Date());
+
+const current = document.getElementById("current-partners");
+const past = document.getElementById("past-partners");
+
+let activeCount = 0;
+let archivedCount = 0;
+
+events.forEach(event => {
+ if(today >= event.archiveDate) {
+  const details = document.createElement("details");
+  const summary = document.createElement("summary");
+  summary.textContent = event.year + " — " + event.name;
+  details.appendChild(summary);
+  details.appendChild(renderEvent(event,true));
+  past.appendChild(details);
+  archivedCount++;
+ } else {
+  current.appendChild(renderEvent(event,false));
+  activeCount++;
+ }
+});
+
+if(!activeCount) {
+ current.innerHTML = "<p style='text-align:center;'>New community partnership opportunities will be announced soon!</p>";
+}
+
+if(!archivedCount) {
+ past.innerHTML = "<p>Our story is just beginning. Past community partners will be permanently recognized here following each fundraiser.</p>";
+}
+
+</script>
+</body>
+</html>
