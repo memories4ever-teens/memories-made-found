@@ -259,14 +259,13 @@ const events = [
 
 const tiers = [
  {id:"featured", title:"Featured Community Partners", slots:0},
- {id:"platinum", title:"Platinum Community Partners", slots:2},
- {id:"gold", title:"Gold Community Partners", slots:4},
- {id:"silver", title:"Silver Community Partners", slots:3},
- {id:"bronze", title:"Bronze Community Partners", slots:4},
+ {id:"platinum", title:"Platinum Community Partners", price:"$1,000", slots:2},
+ {id:"gold", title:"Gold Community Partners", price:"$500", slots:4},
+ {id:"silver", title:"Silver Community Partners", price:"$250", slots:3},
+ {id:"bronze", title:"Bronze Community Partners", price:"$100", slots:4},
  {id:"inkind", title:"In-Kind Community Partners", slots:0},
  {id:"supporter", title:"Community Supporters", slots:0}
 ];
-
 function createPartner(partner) {
  const card = document.createElement(
   partner.website ? "a" : "div"
@@ -329,7 +328,14 @@ function renderEvent(event, archived) {
   const title = document.createElement("h2");
   title.textContent = tier.title;
   group.appendChild(title);
-
+if (tier.price && !archived) {
+  const price = document.createElement("p");
+  price.textContent = tier.price + " Sponsorship";
+  price.style.color = "#665477";
+  price.style.fontWeight = "bold";
+  price.style.margin = "0 0 15px";
+  group.appendChild(price);
+   }
   const grid = document.createElement("div");
   grid.className = "partner-grid";
 
